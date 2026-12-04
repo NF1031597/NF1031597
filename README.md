@@ -8,12 +8,23 @@ I am interested in applying data analytics to practical business problems: impro
 
 ## Technical toolkit
 
-- **Analytics & programming:** Python, Pandas, SQL, PySpark, Matplotlib
-- **Platforms & workflow:** Databricks, Git, GitHub, Jupyter notebooks
+- **Analytics & programming:** Python, Pandas, SQL, PySpark, Matplotlib, SciPy, Plotly
+- **Platforms & workflow:** Databricks, Git, GitHub, Jupyter notebooks, Streamlit
 - **Business analytics:** Exploratory data analysis, data validation, reporting, KPI analysis, documentation
 - **Developing skills:** Power BI (foundational), machine learning through graduate coursework
 
 ## Featured projects
+
+### [Petroleum Intelligence — Production Forecasting Studio](https://github.com/NF1031597/petroleum-intelligence)
+**Petroleum Engineering · Python · SciPy · Streamlit · Temporal Backtesting**
+
+Developed an interactive research prototype for field-level oil production forecasting using **28,667 monthly records** from the Norwegian Offshore Directorate. Compared robust Arps decline curves with a trailing three-month mean and evaluated the forecasting policy on four non-overlapping 12-month test blocks per field.
+
+Across 48 outer-test months per field, pooled MAE was reduced by **28.9% for Ekofisk** and **12.2% for Eldfisk** versus the baseline. The private implementation passed 26 automated tests; the public repository contains a focused reproducible example with five tests.
+
+[Live application](https://horizonte-petroleum-intelligence.streamlit.app) · [Case study and reproducible example](https://github.com/NF1031597/petroleum-intelligence)
+
+**Scope note:** Research prototype with retrospective validation on two fields, not a reserves estimate or an operational decision tool. AI-assisted development, with local testing and deployment by the project owner.
 
 ### [Multi-City Travel Booking Affinity Analysis](https://github.com/NF1031597/multicity-travel-affinity-analysis)
 **PySpark · Databricks · Association Rules · Data Quality**
@@ -43,4 +54,4 @@ Before my graduate studies, I worked in **business development at ALTALA S.A. (2
 - [LinkedIn](https://www.linkedin.com/in/daniel-zapata-gaibor-3a2162134/)
 - [GitHub](https://github.com/NF1031597)
 
-*Currently exploring opportunities in data analytics, business analytics, data quality, and technology-enabled business operations.*
+*Currently exploring opportunities in energy and industrial data analytics, production analytics, business analytics, and technology-enabled operations.*
